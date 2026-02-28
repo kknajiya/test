@@ -1,0 +1,13 @@
+    #head-1{
+        color: violet;
+    }
+    .multi{
+        color: brown;
+    }
+    .btn{
+        color: antiquewhite;
+        background-color: blueviolet;
+        border: 2px red double;
+        border-radius: 12px;
+    }
+    

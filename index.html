@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BCA Department | Excellence in Computer Applications</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f4f6f9;
+color:#222;
+}
+
+/* NAVIGATION */
+
+header{
+background:#0b1c2d;
+padding:15px 80px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+width:100%;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+color:#d4af37;
+font-size:22px;
+font-weight:600;
+}
+
+.logo img{
+height:45px;
+margin-right:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(11,28,45,0.8),rgba(11,28,45,0.8)),
+url('https://images.unsplash.com/photo-1581090700227-1e8b07f16f44');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:0 20px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:50px;
+margin-bottom:20px;
+color:#d4af37;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.hero button{
+padding:12px 30px;
+border:none;
+background:#d4af37;
+color:#0b1c2d;
+font-weight:600;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+border-radius:4px;
+}
+
+.hero button:hover{
+background:white;
+}
+
+/* SECTION */
+
+section{
+padding:80px 100px;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+font-family:'Playfair Display',serif;
+color:#0b1c2d;
+margin-bottom:50px;
+}
+
+/* ABOUT */
+
+.about{
+display:flex;
+align-items:center;
+gap:50px;
+}
+
+.about img{
+width:45%;
+border-radius:8px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.about-text{
+width:55%;
+}
+
+/* COURSES */
+
+.courses{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:8px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#0b1c2d;
+margin-bottom:15px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+}
+
+/* CONTACT */
+
+.contact{
+background:#0b1c2d;
+color:white;
+text-align:center;
+}
+
+.contact h2{
+color:#d4af37;
+}
+
+footer{
+background:#08131f;
+color:#aaa;
+text-align:center;
+padding:15px;
+font-size:14px;
+}
+
+@media(max-width:900px){
+.about{
+flex-direction:column;
+}
+.about img, .about-text{
+width:100%;
+}
+section{
+padding:60px 30px;
+}
+header{
+padding:15px 30px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<img src="https://cdn-icons-png.flaticon.com/512/2920/2920277.png">
+BCA Department
+</div>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<h1>Department of Computer Applications</h1>
+<p>Empowering Future IT Leaders with Innovation, Knowledge & Excellence</p>
+<button>Explore Programs</button>
+</div>
+</div>
+
+<section id="about">
+<h2 class="section-title">About The Department</h2>
+<div class="about">
+<img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c">
+<div class="about-text">
+<p>The Bachelor of Computer Applications (BCA) department is committed to academic excellence, innovation, and professional growth. Our curriculum blends theoretical foundations with practical implementation, preparing students for successful careers in IT industries, research, and entrepreneurship.</p>
+<br>
+<p>We provide advanced computing laboratories, industry-oriented training, and experienced faculty to nurture technical expertise and leadership qualities.</p>
+</div>
+</div>
+</section>
+
+<section id="courses">
+<h2 class="section-title">Our Academic Programs</h2>
+<div class="courses">
+<div class="card">
+<h3>Programming & Development</h3>
+<p>C, C++, Java, Python, Web Development, Mobile App Development.</p>
+</div>
+<div class="card">
+<h3>Database & Analytics</h3>
+<p>SQL, Oracle, Data Science, Big Data, Business Intelligence.</p>
+</div>
+<div class="card">
+<h3>Cyber Security</h3>
+<p>Ethical Hacking, Network Security, Cryptography Fundamentals.</p>
+</div>
+<div class="card">
+<h3>Cloud & AI</h3>
+<p>Cloud Computing, Artificial Intelligence, Machine Learning Basics.</p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">Campus & Labs</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+<img src="https://images.unsplash.com/photo-1537432376769-00a5f4a6a4f6">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<img src="https://images.unsplash.com/photo-1581092916354-7c2a9b7a7e1d">
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<br>
+<p>Email: bcadepartment@college.edu</p>
+<p>Phone: +91 98765 43210</p>
+<p>Address: XYZ College of Computer Applications, Your City</p>
+</section>
+
+<footer>
+© 2026 BCA Department | Designed for Academic Excellence
+</footer>
+
+</body>
+</html>
